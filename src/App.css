@@ -36,3 +36,320 @@
     transform: rotate(360deg);
   }
 }
+
+.loginMancontener {
+  height: 80vh;
+  width: 80vw;
+  background-color: #61dafb;
+  margin-top: 10vh;
+  margin-left: 10vw;
+  border-radius: 15px;
+}
+.loginInput {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 25vw;
+  margin-right: 25vw;
+  padding-top: 100px;
+}
+.loginInputtext {
+  font-size: 25px;
+  border-radius: 5px;
+  border: none;
+}
+.loginBtn {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-left: 5vh;
+  margin-right: 5vh;
+  border: none;
+  height: 60px;
+  border-radius: 10px;
+  font-size: 30px;
+}
+.loginlogo {
+  display: flex;
+  justify-content: center;
+  padding-top: 20px;
+}
+.creatBigdiv {
+  height: 80vh;
+  width: 80vw;
+  background-color: #61dafb;
+  margin-top: 5vh;
+  margin-left: 10vw;
+  border-radius: 15px;
+}
+.creatinput {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+  margin-left: 25vw;
+  margin-right: 25vw;
+  padding-top: 20px;
+}
+.creatInputText {
+  font-size: 25px;
+  border-radius: 5px;
+  border: none;
+}
+.creatAcount {
+  background-color: blueviolet;
+  margin-left: 10vh;
+  margin-right: 10vh;
+  border: none;
+  height: 40px;
+  border-radius: 10px;
+  font-size: 2vw;
+}
+.creatHeading {
+  display: flex;
+  justify-content: center;
+}
+.loginbtn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: darkgreen;
+  border-radius: 8px;
+  color: aliceblue;
+  width: 6vw;
+  font-size: 2vw;
+  border: none;
+}
+.singUpBtn {
+  background-color: brown;
+  border-radius: 8px;
+  color: aliceblue;
+  width: 9vw;
+  font-size: 2vw;
+  border: none;
+  margin-left: 35vw;
+  margin-top: 20px;
+}
+.creatLogin {
+  background-color: #61dafb;
+  margin-left: 70vw;
+  border: none;
+  margin-top: 10px;
+  border-radius: 10px;
+  font-size: 30px;
+  color: black;
+}
+.loginForgot {
+  margin-left: 34vw;
+}
+.expencBigDiv {
+  height: auto;
+  width: 80%;
+  background-color: cadetblue;
+  margin-left: 10%;
+  border-radius: 10px;
+  padding-bottom: 10px;
+}
+.expencHeading {
+  display: flex;
+  justify-content: center;
+}
+.expencInputDiv {
+  display: flex;
+  flex-direction: column;
+  margin-top: 25px;
+  padding-left: 30%;
+  padding-right: 30%;
+  gap: 20px;
+}
+.expenceAddBtn {
+  background-color: chocolate;
+  color: aliceblue;
+  border: none;
+  height: 35px;
+  font-size: 2vh;
+  border-radius: 5px;
+}
+.expencInput {
+  font-size: 25px;
+  border-radius: 10px;
+  border: none;
+  border: solid black;
+}
+.expencLi {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 50px;
+  padding-top: 20px;
+  background-color: chocolate;
+  border-radius: 5px;
+  font-size: 30px;
+  margin-right: 30px;
+  padding-bottom: 10px;
+}
+.expencLiDelete {
+  background-color: darkred;
+  color: aliceblue;
+  border: none;
+  border-radius: 2px;
+}
+.expencLiEdit {
+  background-color: cadetblue;
+  color: black;
+  border: none;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  height: 50px;
+  width: 100px;
+  font-size: 20px;
+}
+.expencUl {
+  background-color: blueviolet;
+  margin-left: 5%;
+  margin-right: 5%;
+  padding-top: 10px;
+  padding-bottom: 40px;
+  border-radius: 10px;
+}
+.expencPopapBigdiv {
+  position: fixed;
+  background-color: rgb(0, 128, 128, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+}
+.expenc-popap {
+  display: flex;
+  flex-direction: column;
+  width: min(600px, 90%);
+  background-color: blanchedalmond;
+  box-shadow: 0 6px 24px rgba(0, 0, 0, 0.2);
+  border-radius: 10px;
+  padding: 20px;
+}
+.expencAddData {
+  background-color: blue;
+  border: none;
+  min-height: 35px;
+  border-radius: 5px;
+  margin-top: 12px;
+  font-size: 20px;
+  padding: 13px;
+  color: aliceblue;
+}
+.expenceTotalAmount {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  margin-left: 15%;
+  margin-right: 15%;
+}
+.cancle {
+  background-color: chartreuse;
+  border: none;
+  border-radius: 2px;
+}
+.expencAddBtn {
+  display: flex;
+  justify-content: space-evenly;
+}
+.headerBigDiv{
+  min-height: 200px;
+  width: 100%;
+  background-color: blue;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 10%;
+  padding-right: 10%;
+  
+}
+.headerHeding{
+  color: antiquewhite;
+}
+.headerButton{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+/* .headerLeaderBoard{
+border-radius: 5px;
+border: none;
+color: aliceblue;
+max-height: 5px;
+} */
+
+.Buypremiuminputdiv{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: 20px;
+}
+.BuypremiumInput{
+  font-size: 25px;
+}
+.BuypremiumBtn{
+  margin-top: 20px;
+}
+.buypremiumok{
+  margin-left: 30px
+  ;
+}
+  /* .AdminBigdiv{
+background-color: #61dafb;
+min-height: 350px;
+width: 50%;
+display: flex;
+margin-left: 25%;
+justify-content: center;
+margin-top: 25px;
+padding-top: 25px;
+border-radius: 10px;
+margin-bottom: 20px;
+  } */
+.AdminInput{
+  font-size: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.AdminInputvalue{
+  font-size: 25px;
+  border-radius: 5px;
+  border: none;
+  background-color: burlywood;
+  border: none;
+}
+.AdminAddbutton{
+  display: flex;
+  justify-content: center;
+  width: 80px;
+  margin-left: 45%;
+  margin-top: 15px;
+  margin-bottom: 15px;
+}
+.creatacountbtn{
+  display: flex;
+  justify-content: center;
+  width: 120px;
+  margin-left: 40%;
+}
+.Adminpopapbtn{
+  display: flex;
+  justify-content: space-evenly;
+}
+.adminspinner{
+  display: flex;
+  justify-content: center;
+  margin-top: 40vh;
+}
